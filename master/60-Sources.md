@@ -2,9 +2,9 @@
 document_id: university_physics_en:sources
 series_id: university_physics_en:_index
 series_part: 327
-document_version: 0.1.1
+document_version: 0.1.2
 created: '2026-11-21'
-updated: '2026-11-27'
+updated: '2026-11-29'
 title: Sources – University Physics
 author: Stephan Kühn
 document_type: Supporting material
@@ -28,7 +28,7 @@ license: CC BY-NC-SA 4.0 International
 
 # University – Physics – Sources {#quellenverzeichnis}
 
-This index covers **329 distinct external web addresses** cited in all **323 lesson drafts**. Each URL appears once, with direct links to the lessons that cite it. Source labels were normalized against the source standard; prior access evidence comes from lesson references or the original URL review queue. A URL alone does not establish support for every claim; the relevant passages in the original sources remain decisive.
+This index covers **331 distinct external web addresses** cited in all **323 lesson drafts** and the introduction. Each URL appears once, with direct links to the lessons that cite it. Source labels were normalized against the source standard; prior access evidence comes from lesson references or the original URL review queue. A URL alone does not establish support for every claim; the relevant passages in the original sources remain decisive.
 
 ## Scope and usage {#S1}
 
@@ -37,10 +37,10 @@ Grouping follows the module of first occurrence; URLs reused in other modules ar
 ## M1 – Bachelor: Foundations of Physics {#S2}
 
 - [KIT – Sicherheitshinweise im P1/P2-Praktikum](https://labs.physik.kit.edu/prakt-klass-physik-manuals/Security/) · Location: lines 46–53, 328–334; Used in: [M1-L6](30-M01-L06.md)
-- [OpenStax – University Physics Volume 1 §1.1 The Scope and Scale of Physics](https://openstax.org/books/university-physics-volume-1/pages/1-1-the-scope-and-scale-of-physics) · Location: lines 22–31, 68–74; Used in: [M1-L1](30-M01-L01.md), [M1-L3](30-M01-L03.md) · Last accessed: 2026-11-20
+- [OpenStax – University Physics Volume 1 §1.1 The Scope and Scale of Physics](https://openstax.org/books/university-physics-volume-1/pages/1-1-the-scope-and-scale-of-physics) · Location: lines 22–31, 68–74; Used in: [M1-L1](30-M01-L01.md), [M1-L3](30-M01-L03.md) · Last accessed: 2026-11-20 · Also used in: [Introduction](10-Introduction.md)
 - [OpenStax – University Physics Volume 1, 1.4 Dimensional Analysis](https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis) · Location: § 1.4, Learning Objectives and presentation of base dimensions; Used in: [M1-L2](30-M01-L02.md) · Last accessed: 2026-11-20
 - [OpenStax – University Physics Volume 1 §1.5 Estimates and Fermi Calculations](https://openstax.org/books/university-physics-volume-1/pages/1-5-estimates-and-fermi-calculations) · Location: lines 22–29, 46–58; Used in: [M1-L3](30-M01-L03.md) · Last accessed: 2026-11-20
-- [OpenStax – University Physics Volume 1 §15.4 Pendulums](https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums) · Location: lines 27–34, 40–59; eqs. 15.17–15.19; Used in: [M1-L1](30-M01-L01.md), [M1-L6](30-M01-L06.md) · Last accessed: 2026-11-20
+- [OpenStax – University Physics Volume 1 §15.4 Pendulums](https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums) · Location: lines 27–34, 40–59; eqs. 15.17–15.19; Used in: [M1-L1](30-M01-L01.md), [M1-L6](30-M01-L06.md) · Last accessed: 2026-11-20 · Also used in: [Introduction](10-Introduction.md)
 - [OpenStax – University Physics Volume 1 §2.2 Coordinate Systems and Components of a Vector](https://openstax.org/books/university-physics-volume-1/pages/2-2-coordinate-systems-and-components-of-a-vector) · Location: lines 26–31, 64–74; eqs. 2.14; Used in: [M1-L4](30-M01-L04.md) · Last accessed: 2026-11-20
 - [OpenStax – University Physics Volume 1 Ch. 2 Introduction](https://openstax.org/books/university-physics-volume-1/pages/2-introduction) · Location: lines 20–22; Used in: [M1-L4](30-M01-L04.md) · Last accessed: 2026-11-20
 - [OpenStax – University Physics Volume 1 §3.2 Instantaneous Velocity and Speed](https://openstax.org/books/university-physics-volume-1/pages/3-2-instantaneous-velocity-and-speed) · Location: lines 35–44, 138–149; eqs. 3.4; Used in: [M1-L5](30-M01-L05.md) · Last accessed: 2026-11-20
@@ -48,7 +48,7 @@ Grouping follows the module of first occurrence; URLs reused in other modules ar
 - [BIPM – The International System of Units (SI)](https://www.bipm.org/en/measurement-units) · Location: The seven SI base units; From scientific definitions to measurements in practice; Used in: [M1-L2](30-M01-L02.md) · Last accessed: 2026-11-20
 - [BIPM – SI Brochure: The International System of Units (SI), 9th ed. (2019), v4.01 (2026)](https://www.bipm.org/en/publications/si-brochure) · Location: Landing page; PDF pp. 123–124, 129 (PDF indices 12, 13, 18; visually checked); Used in: [M1-L2](30-M01-L02.md) · Last accessed: 2026-11-20
 - [Kodex – Leitlinien zur Sicherung guter wissenschaftlicher Praxis](https://www.dfg.de/de/grundlagen-themen/grundlagen-und-prinzipien-der-foerderung/gwp/kodex) · Location: lines 633–642; Used in: [M1-L6](30-M01-L06.md) · Last accessed: 2026-11-20
-- [NIST – TN 1297: 3. Type A Evaluation of Standard Uncertainty](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-3-type-evaluation-standard-uncertainty) · Location: § 3, reference to A-5; Used in: [M1-L6](30-M01-L06.md), [M16-L2](30-M16-L02.md), [M16-L3](30-M16-L03.md) · Last accessed: 2026-11-20
+- [NIST – TN 1297: 3. Type A Evaluation of Standard Uncertainty](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-3-type-evaluation-standard-uncertainty) · Location: § 3, reference to A-5; Used in: [M1-L6](30-M01-L06.md), [M16-L2](30-M16-L02.md), [M16-L3](30-M16-L03.md) · Last accessed: 2026-11-20 · Also used in: [Introduction](10-Introduction.md)
 - [NIST – TN 1297: Appendix A. Law of Propagation of Uncertainty](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty) · Location: A.3–A.4, equations A-3 to A-5; Used in: [M1-L6](30-M01-L06.md), [M16-L3](30-M16-L03.md), [M16-L4](30-M16-L04.md), [M16-L5](30-M16-L05.md), [M19-L1](30-M19-L01.md) · Last accessed: 2026-11-20
 
 ## M2 – Bachelor: Mathematical Methods for Physics {#S3}
@@ -493,3 +493,8 @@ Grouping follows the module of first occurrence; URLs reused in other modules ar
 - [NIST – Combined Standard Uncertainty, Technical Note 1297](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-5-combined-standard-uncertainty) · Location: TN 1297, paras. 5.1–5.2: combined standard uncertainty, covariances and corrections; Used in: [M43-L2](30-M43-L02.md), [M43-L4](30-M43-L04.md), [M43-L7](30-M43-L07.md) · Last accessed: 2026-11-21
 
 [Course introduction](20-Overview.md) · [Study path](50-Study-Path.md)
+
+## References for the introduction {#S45}
+
+- [Buchwald / Fox (eds.) – The Oxford Handbook of the History of Physics (2013)](https://academic.oup.com/edited-volume/38638) · Abstract: development of physics, seventeenth to twentieth centuries · Last accessed: 2026-11-29 · Content verified: 2026-11-29 · [Introduction](10-Introduction.md)
+- [LIGO Lab / Caltech – LIGO Detected Gravitational Waves from Black Holes](https://www.ligo.caltech.edu/detection) · First detection in 2015 and gravitational-wave astronomy · Last accessed: 2026-11-29 · Content verified: 2026-11-29 · [Introduction](10-Introduction.md)
